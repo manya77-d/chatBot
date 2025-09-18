@@ -1,0 +1,30 @@
+.chat-window {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  background: #343541;
+  color: #fff;
+}
+.messages {
+  flex-grow: 1;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+textarea {
+  width: 100%;
+  height: 60px;
+  resize: none;
+  padding: 8px;
+  background: #202123;
+  color: #fff;
+  border: 1px solid #444654;
+}
+button {
+  margin-top: 5px;
+  padding: 8px 12px;
+  background: #19a37f;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}

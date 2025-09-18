@@ -1,0 +1,60 @@
+.sidebar {
+  width: 280px;
+  max-width: 280px;
+  background: var(--sidebar);
+  border-radius: 12px;
+  padding: 14px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  height: calc(100vh - 40px);
+  overflow: hidden;
+}
+
+.sidebar-top { display:flex; justify-content:center; }
+.new-chat-btn {
+  width:100%;
+  background:linear-gradient(90deg,var(--card),#14202b);
+  border:none;
+  color:var(--white);
+  padding:10px;
+  border-radius:8px;
+  font-weight:600;
+  cursor:pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+.history {
+  flex:1;
+  overflow:auto;
+  padding-right:8px;
+  margin-top:8px;
+}
+
+.history-item {
+  background: transparent;
+  border-radius:8px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px;
+  margin-bottom:8px;
+  cursor:pointer;
+  transition: background .15s;
+}
+
+.history-item:hover { background: rgba(255,255,255,0.03); }
+
+.history-item.active {
+  background: linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border-left: 3px solid var(--accent);
+}
+
+.history-title { color:var(--light); font-size:14px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+.del-btn {
+  background:transparent; border:none; color:var(--muted); cursor:pointer; font-size:14px;
+}
+
+.no-chats { color:var(--muted); padding:12px; font-size:13px; }
+.sidebar-footer { text-align:center; color:var(--muted); font-size:12px; padding-top:8px; }

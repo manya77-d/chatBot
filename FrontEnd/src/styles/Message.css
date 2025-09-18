@@ -1,0 +1,14 @@
+.message {
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  max-width: 70%;
+}
+.message.user {
+  background: #444654;
+  align-self: flex-end;
+}
+.message.ai {
+  background: #10a37f;
+  align-self: flex-start;
+}

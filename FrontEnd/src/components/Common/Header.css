@@ -1,0 +1,15 @@
+.chat-header {
+  height:64px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
+}
+
+.title { font-weight:700; font-size:16px; color:var(--light); }
+.top-btn {
+  background:transparent;border:1px solid rgba(255,255,255,0.04); padding:8px 12px; border-radius:8px; color:var(--white);
+  cursor:pointer;
+}

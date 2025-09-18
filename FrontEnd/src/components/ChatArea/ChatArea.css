@@ -1,0 +1,17 @@
+.chat-area {
+  flex:1;
+  min-width:0;
+  background: transparent;
+  border-radius:12px;
+  display:flex;
+  flex-direction:column;
+  height: calc(100vh - 40px);
+  max-height: calc(100vh - 40px);
+  overflow:hidden;
+  border: 1px solid rgba(255,255,255,0.03);
+  backdrop-filter: blur(6px);
+}
+.chat-area.empty {
+  display:flex; align-items:center; justify-content:center;
+}
+.empty-inner { text-align:center; color:var(--muted); padding:24px; }

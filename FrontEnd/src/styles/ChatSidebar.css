@@ -1,0 +1,30 @@
+.chat-sidebar {
+  width: 250px;
+  background: #202123;
+  color: #fff;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.chat-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+.chat-sidebar li {
+  padding: 10px;
+  cursor: pointer;
+}
+.chat-sidebar li.active {
+  background: #444654;
+}
+.new-chat-btn {
+  padding: 8px;
+  background: #3e3f4b;
+  border: none;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 10px;
+}

@@ -1,0 +1,22 @@
+.composer {
+  display:flex;
+  gap:12px;
+  padding:12px;
+  border-top:1px solid rgba(255,255,255,0.03);
+  align-items:flex-end;
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
+}
+
+.composer-input {
+  flex:1; resize:vertical; min-height:44px; max-height:200px;
+  background:transparent; border:1px solid rgba(255,255,255,0.03); padding:10px; border-radius:8px; color:var(--white);
+  font-size:14px; outline:none;
+}
+
+.composer-actions { display:flex; align-items:center; gap:8px; }
+
+.send-btn {
+  background:var(--accent); border:none; color:#fff; padding:10px 14px; border-radius:8px; cursor:pointer; font-weight:600;
+}
+
+.send-btn:disabled { opacity:0.6; cursor:default; }
